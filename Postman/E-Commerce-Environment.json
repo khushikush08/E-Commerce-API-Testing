@@ -1,0 +1,34 @@
+{
+	"id": "b6fab513-73ad-4bf2-ae6d-a8f0eaf751b5",
+	"name": "E-Commerce Testing Environment",
+	"values": [
+		{
+    "key": "base_url",
+    "value": "https://fakestoreapi.com",
+    "type": "default",
+    "enabled": true
+},
+		{
+			"key": "auth_token",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "dynamic_username",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "dynamic_email",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-12-09T09:03:59.671Z",
+	"_postman_exported_using": "Postman/12.40.2"
+}
