@@ -98,18 +98,26 @@ newman run "Postman/E-Commerce-Collection.json" -e "Postman/E-Commerce-Environme
 ```text
 E-Commerce-API-Testing/
 │
+├── Bug-Reports/
+│   └── Bug-Report.md
+│
 ├── Postman/
 │   ├── E-Commerce-Collection.json
 │   └── E-Commerce-Environment.json
 │
+├── Screenshots/
+│   ├── 01-Postman-Collection.png
+│   ├── 02-Products-Testing.png
+│   ├── 03-Authentication-Testing.png
+│   ├── 04-Newman-Full-Execution.png
+│   └── 05-HTML-Report.png
+│
+├── Test-Cases/
+│   └── Product_Test_Data.csv
+│
 ├── Test-Reports/
 │   ├── API-Test-Report.html
 │   └── Test-Execution-Summary.md
-│
-├── Bug-Reports/
-│   └── Bug-Report.md
-│
-├── Screenshots/
 │
 └── README.md
 ```
