@@ -140,3 +140,32 @@ FakeStore API: https://fakestoreapi.com
 ## Disclaimer
 
 FakeStore API is a demo API used for learning and testing purposes. The reported validation limitations reflect the observed behavior of this demo service and should not automatically be interpreted as production application defects.
+
+---
+
+## Screenshots
+
+### 1. Postman Collection
+![Postman Collection](Screenshots/01-Postman-Collection.png)
+
+### 2. Products API Testing
+![Products Testing](Screenshots/02-Products-Testing.png)
+
+### 3. Authentication Testing
+![Authentication Testing](Screenshots/03-Authentication-Testing.png)
+
+### 4. Newman Full Execution
+![Newman Execution](Screenshots/04-Newman-Full-Execution.png)
+
+### 5. Newman HTML Report
+![HTML Report](Screenshots/05-HTML-Report.png)
+
+---
+
+## Test Execution Report
+
+The complete HTML test execution report is available here:
+
+[View API Test Report](Test-Reports/API-Test-Report.html)
+
+[View Test Execution Summary](Test-Reports/Test-Execution-Summary.md)
